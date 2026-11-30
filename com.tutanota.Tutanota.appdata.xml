@@ -60,7 +60,16 @@
     <url type="help">https://tuta.com/support</url>
     <url type="donation">https://tuta.com/community#donate</url>
     <content_rating type="oars-1.1"/>
+    
     <releases>
+      <release version="373.261126.0" date="2026-11-30">
+        <description>
+	  <p>
+	    Check out the release notes on GitHub:
+        https://github.com/tutao/tutanota/releases/tutanota-desktop-release-373.261126.0
+	  </p>
+        </description>
+      </release>
       <release version="371.261123.0" date="2026-11-24">
         <description>
 	  <p>
