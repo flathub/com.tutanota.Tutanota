@@ -27,8 +27,7 @@ git submodule update
 
 # generate the client
 npm install
-npm run build-packages
-node desktop --unpacked --custom-desktop-release
+node desktop prod --unpacked --custom-desktop-release
 cd ..
 
 echo "packing client"
