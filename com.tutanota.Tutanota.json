@@ -58,8 +58,8 @@
         {
           "dest-filename": "tutanota-unpacked-linux.tar.gz",
           "type": "file",
-          "sha256": "70cb46f82d13f9a4663026a6535c3d9db6edc3c0768c810e92bcadaa97764b6e",
-          "url": "https://github.com/tutao/tutanota/releases/download/tutanota-desktop-release-375.261202.1/tutanota-desktop-375.261202.1-unpacked-linux.tar.gz"
+          "sha256": "3739f082e1ae3750ce97f655907d937efee63503c91791cf72a8cbc8968d0beb",
+          "url": "https://github.com/tutao/tutanota/releases/download/tutanota-desktop-release-377.261215.0/tutanota-desktop-377.261215.0-unpacked-linux.tar.gz"
         },
         {
           "type": "script",

@@ -62,7 +62,16 @@
     <content_rating type="oars-1.1"/>
     
     
+    
     <releases>
+      <release version="377.261215.0" date="2026-12-17">
+        <description>
+	  <p>
+	    Check out the release notes on GitHub:
+        https://github.com/tutao/tutanota/releases/tutanota-desktop-release-377.261215.0
+	  </p>
+        </description>
+      </release>
       <release version="375.261202.1" date="2026-12-04">
         <description>
 	  <p>
